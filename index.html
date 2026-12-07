@@ -14,6 +14,17 @@ if (!matchMedia('(prefers-reduced-motion: reduce)').matches && 'IntersectionObse
 <meta name="description" content="Kerth Michael Yadao is an IT specialist and virtual assistant based in Manila, Philippines — server administration, data management, technical support and automation for small teams.">
 <meta name="author" content="Kerth Michael Fernandez Yadao">
 <link rel="canonical" href="https://kerthmfy.github.io/portfolio_/">
+<!-- Let search and AI crawlers quote the whole page, not just a two-line snippet -->
+<meta name="robots" content="index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1">
+<meta name="googlebot" content="index, follow, max-snippet:-1, max-image-preview:large">
+<link rel="alternate" type="text/markdown" href="./llms.txt" title="Plain-text summary for AI assistants">
+<!-- Entity links: help search engines confirm these profiles are the same person -->
+<link rel="me" href="https://kerthmfy.github.io/thegoat/">
+<link rel="me" href="https://www.linkedin.com/in/kerthfyadao">
+<link rel="me" href="https://github.com/kerthmfy">
+<link rel="me" href="https://www.onlinejobs.ph/jobseekers/info/4385588">
+<link rel="me" href="https://kerth.bandcamp.com/album/trajectories">
+<link rel="me" href="https://soundcloud.com/kerth-yadao-239260216">
 
 <!-- Link previews (Slack, Discord, LinkedIn, iMessage, X) *thanks "this is a modern mf website" for this -->
 <meta property="og:type" content="profile">
@@ -39,18 +50,159 @@ if (!matchMedia('(prefers-reduced-motion: reduce)').matches && 'IntersectionObse
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
-  "@type": "Person",
-  "name": "Kerth Michael Yadao",
-  "alternateName": "KMY.",
-  "url": "https://kerthmfy.github.io/portfolio_/",
-  "image": "https://kerthmfy.github.io/portfolio_/og.png",
-  "jobTitle": "IT Specialist & Virtual Assistant",
-  "description": "Kerth Michael Yadao is an IT specialist and virtual assistant based in Manila, Philippines — server administration, data management, technical support and automation for small teams.",
-  "address": { "@type": "PostalAddress", "addressLocality": "Manila", "addressCountry": "PH" },
-  "sameAs": [
-    "https://www.linkedin.com/in/kerthfyadao",
-    "https://www.onlinejobs.ph/jobseekers/info/4385588",
-    "https://kerth.bandcamp.com/album/trajectories"
+  "@graph": [
+    {
+      "@type": "Person",
+      "@id": "https://kerthmfy.github.io/portfolio_/#person",
+      "name": "Kerth Michael Yadao",
+      "givenName": "Kerth Michael",
+      "familyName": "Yadao",
+      "alternateName": ["KMY.", "kerthmfy", "Kerth Michael Fernandez Yadao"],
+      "url": "https://kerthmfy.github.io/portfolio_/",
+      "mainEntityOfPage": "https://kerthmfy.github.io/portfolio_/",
+      "image": "https://kerthmfy.github.io/portfolio_/portrait.png",
+      "email": "mailto:yadaokerthmichael@gmail.com",
+      "jobTitle": "IT Specialist & Virtual Assistant",
+      "description": "Kerth Michael Yadao is an IT specialist and virtual assistant based in Manila, Philippines — server administration, data management, technical support and automation for small teams.",
+      "address": {
+        "@type": "PostalAddress",
+        "addressLocality": "Manila",
+        "addressCountry": "PH"
+      },
+      "worksFor": {
+        "@type": "Organization",
+        "name": "RealPage, Inc.",
+        "address": { "@type": "PostalAddress", "addressLocality": "Pasig", "addressRegion": "Metro Manila", "addressCountry": "PH" }
+      },
+      "hasOccupation": {
+        "@type": "Occupation",
+        "name": "IT Specialist & Virtual Assistant",
+        "description": "Remote IT support, CRM and data management, customer support, appointment setting and documentation for small teams and real estate businesses.",
+        "skills": "Linux and Ubuntu server administration, Docker, Caddy, Tailscale, Salesforce CRM administration, data entry and data management, inbound customer support, escalation handling, appointment setting, maintenance dispatch, documentation and reporting, workflow automation"
+      },
+      "knowsAbout": [
+        "IT support",
+        "server administration",
+        "Linux (Ubuntu)",
+        "Docker and Docker Compose",
+        "self-hosting and homelab servers",
+        "CRM administration (Salesforce)",
+        "data entry and data management",
+        "inbound customer support",
+        "escalation handling",
+        "appointment setting",
+        "maintenance dispatch",
+        "documentation and reporting",
+        "workflow automation",
+        "real estate virtual assistance"
+      ],
+      "knowsLanguage": ["English", "Filipino"],
+      "hasCredential": [
+        { "@type": "EducationalOccupationalCredential", "name": "Lean Six Sigma — White Belt" },
+        { "@type": "EducationalOccupationalCredential", "name": "Lean Six Sigma — Yellow Belt" },
+        { "@type": "EducationalOccupationalCredential", "name": "Design for Six Sigma — Green Belt" },
+        { "@type": "EducationalOccupationalCredential", "name": "CompTIA IT Fundamentals (ITF+)" }
+      ],
+      "sameAs": [
+        "https://kerthmfy.github.io/thegoat/",
+        "https://www.linkedin.com/in/kerthfyadao",
+        "https://github.com/kerthmfy",
+        "https://www.onlinejobs.ph/jobseekers/info/4385588",
+        "https://kerth.bandcamp.com/album/trajectories",
+        "https://soundcloud.com/kerth-yadao-239260216"
+      ],
+      "makesOffer": [
+        { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Real Estate Admin VA", "description": "Appointment setting for property viewings, tenant communications, maintenance coordination and CRM updates." } },
+        { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Inbound Customer Support", "description": "High-volume inbound calls, resident and client inquiries, escalation triage and case logging." } },
+        { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "CRM & Data Management", "description": "Creating and updating records, managing case logs, building reports and maintaining clean data in Salesforce and other CRM platforms." } },
+        { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Appointment Setting", "description": "Scheduling and confirming property viewings, service appointments and prospect calls, with the CRM kept up to date." } },
+        { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Documentation & Reports", "description": "SOPs, meeting notes, case documentation and reports in Microsoft 365." } },
+        { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Maintenance Dispatch Support", "description": "Logging maintenance requests, coordinating with teams and managing resident expectations." } }
+      ]
+    },
+    {
+      "@type": "WebSite",
+      "@id": "https://kerthmfy.github.io/portfolio_/#website",
+      "url": "https://kerthmfy.github.io/portfolio_/",
+      "name": "KMY. — Kerth Michael Yadao",
+      "inLanguage": "en",
+      "publisher": { "@id": "https://kerthmfy.github.io/portfolio_/#person" }
+    },
+    {
+      "@type": "ProfilePage",
+      "@id": "https://kerthmfy.github.io/portfolio_/#page",
+      "url": "https://kerthmfy.github.io/portfolio_/",
+      "name": "Kerth Michael Yadao — IT Specialist & Virtual Assistant",
+      "isPartOf": { "@id": "https://kerthmfy.github.io/portfolio_/#website" },
+      "about": { "@id": "https://kerthmfy.github.io/portfolio_/#person" },
+      "primaryImageOfPage": "https://kerthmfy.github.io/portfolio_/og.png",
+      "inLanguage": "en",
+      "dateModified": "2026-12-08"
+    },
+    {
+      "@type": "MusicAlbum",
+      "@id": "https://kerthmfy.github.io/portfolio_/#trajectories",
+      "name": "Trajectories",
+      "albumProductionType": "StudioAlbum",
+      "byArtist": { "@id": "https://kerthmfy.github.io/portfolio_/#person" },
+      "url": "https://kerth.bandcamp.com/album/trajectories",
+      "description": "Debut album composed, arranged and produced entirely by Kerth Michael Yadao."
+    },
+    {
+      "@type": "FAQPage",
+      "@id": "https://kerthmfy.github.io/portfolio_/#faq",
+      "isPartOf": { "@id": "https://kerthmfy.github.io/portfolio_/#website" },
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Who is Kerth Michael Yadao?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Kerth Michael Yadao is an IT specialist and virtual assistant based in Manila, Philippines (UTC+8). He spent two years at RealPage, Inc. handling inbound support, escalated cases, CRM and data management, appointment setting and maintenance dispatch for multifamily real estate clients."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "What services does Kerth Michael Yadao offer?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Real estate admin virtual assistance, inbound customer support, CRM and data management, appointment setting, documentation and reports, and maintenance dispatch support."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "What tools and platforms does he work with?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Salesforce, Genesys Cloud, property management CRMs, Microsoft 365 and SharePoint, plus Linux (Ubuntu), Bash, Docker, Caddy and Tailscale for his self-hosted server projects."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Is he available for remote work?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes. He is based in Manila at UTC+8 and is open to remote roles and freelance projects with flexible hours and overlap with US, AU and EU teams."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How can I contact him?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Email yadaokerthmichael@gmail.com, message him on LinkedIn at linkedin.com/in/kerthfyadao, or reach him through his OnlineJobs.ph profile."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "What else has he built?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "A self-hosted Ubuntu server running 15+ Docker services behind Caddy and Tailscale, the open-source Matinee client for Letterboxd on iOS 6, the iOS 6 apps and tweaks he keeps alive (documented on his personal site at kerthmfy.github.io/thegoat), and his debut album Trajectories."
+          }
+        }
+      ]
+    }
   ]
 }
 </script>
@@ -2706,6 +2858,50 @@ dialog.cmdk::backdrop {
   .hero-glow { translate: none !important; }
 }
 
+/* ─── 23. FAQ ─── */
+
+.faq-list {
+  display: grid;
+  gap: var(--space-3);
+  max-width: var(--content-default);
+}
+.faq-item {
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-lg);
+  padding: var(--space-4) var(--space-5);
+  transition: border-color var(--transition), box-shadow var(--transition);
+}
+.faq-item[open] {
+  border-color: color-mix(in oklab, var(--primary) 40%, transparent);
+  box-shadow: var(--shadow-sm);
+}
+.faq-item summary {
+  cursor: pointer;
+  list-style: none;
+  display: flex;
+  gap: var(--space-3);
+  align-items: baseline;
+  font: 600 var(--text-sm)/1.45 var(--font-display);
+  color: var(--text);
+}
+.faq-item summary::-webkit-details-marker { display: none; }
+.faq-item summary::before {
+  content: "$";
+  font-family: var(--font-mono);
+  font-weight: 700;
+  color: var(--primary);
+  flex: none;
+}
+.faq-item summary:focus-visible { outline: 2px solid var(--primary); outline-offset: 3px; }
+.faq-item p {
+  margin: var(--space-3) 0 0;
+  padding-left: calc(var(--space-3) + 0.65em);
+  color: var(--text-muted);
+  font-size: var(--text-sm);
+  line-height: 1.65;
+}
+
 </style>
 </head>
 <body>
@@ -2728,6 +2924,7 @@ dialog.cmdk::backdrop {
       <li><a href="#experience">Experience</a></li>
       <li><a href="#projects">Projects</a></li>
       <li><a href="#music">Music</a></li>
+      <li><a href="#faq">FAQ</a></li>
       <li><a href="#contact">Contact</a></li>
     </ul>
     <button class="theme-btn" data-theme-toggle aria-label="Switch to dark mode">
@@ -2834,12 +3031,12 @@ dialog.cmdk::backdrop {
   <div class="container has-rail">
     <div class="section-rail">
   <p class="eyebrow reveal"><span class="term-path" aria-hidden="true">kerth@portfolio:~$</span> <span class="term-cmd-text">cat ./about.txt</span></p>
-      <h2 class="section-heading reveal">   </h2>
+      <h2 class="section-heading reveal">About <em>me</em></h2>
   </div>
     <div class="about-grid">
       <div class="reveal">
         <div class="about-body">
-          <p>I'm <strong><em>Kerth Michael Yadao</em></strong>, a professional based in Manila, Philippines. Over the past two years at <strong><em>one of the leading real estate technology companies globally</strong></em> — I've gone from inbound calls to handling escalated cases directly with management.</p>
+          <p>I'm <strong><em>Kerth Michael Yadao</em></strong>, a professional based in Manila, Philippines. Over the past two years at <strong><em>one of the leading real estate technology companies globally</em></strong> — I've gone from inbound calls to handling escalated cases directly with management.</p>
           <p>I'm transitioning into remote work because I want to explore more opportunities and go outside my comfort zone, and apply what I know in a more flexible, results-driven setup.</p>
         </div>
         <div class="cert-block">
@@ -3199,13 +3396,56 @@ dialog.cmdk::backdrop {
 </section>
 
 
+<!-- FAQ -->
+<section id="faq">
+  <div class="container has-rail">
+    <div class="section-rail">
+  <p class="eyebrow reveal"><span class="term-path" aria-hidden="true">kerth@portfolio:~$</span> <span class="term-cmd-text">grep -i ./faq.txt</span></p>
+      <h2 class="section-heading reveal">Common <em>questions</em></h2>
+  </div>
+    <div class="faq-list reveal">
+
+      <details class="faq-item">
+        <summary>Who is Kerth Michael Yadao?</summary>
+        <p>Kerth Michael Yadao is an IT specialist and virtual assistant based in Manila, Philippines (UTC+8). He spent two years at RealPage, Inc. handling inbound support, escalated cases, CRM and data management, appointment setting and maintenance dispatch for multifamily real estate clients.</p>
+      </details>
+
+      <details class="faq-item">
+        <summary>What services does he offer?</summary>
+        <p>Real estate admin virtual assistance, inbound customer support, CRM and data management, appointment setting, documentation and reports, and maintenance dispatch support.</p>
+      </details>
+
+      <details class="faq-item">
+        <summary>What tools and platforms does he work with?</summary>
+        <p>Salesforce, Genesys Cloud, property management CRMs, Microsoft 365 and SharePoint, plus Linux (Ubuntu), Bash, Docker, Caddy and Tailscale for his self-hosted server projects.</p>
+      </details>
+
+      <details class="faq-item">
+        <summary>Is he available for remote work?</summary>
+        <p>Yes. He is based in Manila at UTC+8 and is open to remote roles and freelance projects with flexible hours and overlap with US, AU and EU teams.</p>
+      </details>
+
+      <details class="faq-item">
+        <summary>How can I contact him?</summary>
+        <p>Email <a href="mailto:yadaokerthmichael@gmail.com">yadaokerthmichael@gmail.com</a>, message him on <a href="https://www.linkedin.com/in/kerthfyadao" target="_blank" rel="noopener noreferrer">LinkedIn</a>, or reach him through his <a href="https://www.onlinejobs.ph/jobseekers/info/4385588" target="_blank" rel="noopener noreferrer">OnlineJobs.ph</a> profile.</p>
+      </details>
+
+      <details class="faq-item">
+        <summary>What else has he built?</summary>
+        <p>A self-hosted Ubuntu server running 15+ Docker services behind Caddy and Tailscale, the open-source <a href="https://github.com/kerthmfy/Matinee-ios6" target="_blank" rel="noopener noreferrer">Matinee</a> client for Letterboxd on iOS 6, the iOS 6 apps and tweaks he keeps alive on his <a href="https://kerthmfy.github.io/thegoat/" target="_blank" rel="noopener noreferrer">personal site</a>, and his debut album <em>Trajectories</em>.</p>
+      </details>
+
+    </div>
+  </div>
+</section>
+
 <!-- CONTACT -->
 <section id="contact">
   <div class="term-window mail-window reveal">
     <div class="term-bar">
       <span class="term-dots" aria-hidden="true"><i></i><i></i><i></i></span>
       <span class="term-bar-title">kerth@portfolio: ~ &mdash; compose</span>
-      <span class="term-bar-shell" aria-hidden="true">07 / contact</span>
+      <span class="term-bar-shell" aria-hidden="true">08 / contact</span>
     </div>
 
     <div class="mail-body">
@@ -3251,6 +3491,7 @@ dialog.cmdk::backdrop {
   <div class="footer-row">
     <span>© 2026 Kerth Michael Yadao · Manila, Philippines</span>
     <div class="footer-links">
+      <a href="https://kerthmfy.github.io/thegoat/" target="_blank" rel="noopener noreferrer">personal site</a>
       <a href="https://www.linkedin.com/in/kerthfyadao" target="_blank" rel="noopener noreferrer">linkedin</a>
       <a href="https://www.onlinejobs.ph/jobseekers/info/4385588" target="_blank" rel="noopener noreferrer">onlinejobs.ph</a>
     </div>

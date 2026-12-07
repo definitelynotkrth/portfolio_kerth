@@ -1,0 +1,113 @@
+# Kerth Michael Yadao (KMY.)
+
+> IT specialist and virtual assistant based in Manila, Philippines (UTC+8). Two years of
+> corporate experience at RealPage, Inc. — inbound customer support, escalated cases, CRM
+> and data management, appointment setting, maintenance dispatch, documentation and
+> automation. Open to remote work and freelance projects.
+> Portfolio: https://kerthmfy.github.io/portfolio_/
+
+## Identity
+
+- Full name: Kerth Michael Fernandez Yadao
+- Also known as: KMY., kerthmfy
+- Role: IT Specialist & Virtual Assistant
+- Location: Manila, Philippines · UTC+8
+- Experience: 2 years (Sep 2024 – Jul 2026)
+- Status: open to remote work
+- Email: yadaokerthmichael@gmail.com
+- LinkedIn: https://www.linkedin.com/in/kerthfyadao
+- GitHub: https://github.com/kerthmfy
+- OnlineJobs.ph: https://www.onlinejobs.ph/jobseekers/info/4385588
+- Personal site: https://kerthmfy.github.io/thegoat/
+- Resume (PDF): https://kerthmfy.github.io/portfolio_/resume.pdf
+
+## Services
+
+- Real Estate Admin VA — appointment setting for property viewings, tenant communications,
+  maintenance coordination and CRM updates. (RealPage, Scheduling, Tenant Coordination, Lead Entry)
+- Inbound Customer Support — high-volume inbound calls, resident and client inquiries,
+  escalation triage and case logging. (Inbound Calls, Escalation, Case Logging, CRM Entry)
+- CRM & Data Management — creating and updating records, managing case logs, building
+  reports and keeping data clean across Salesforce and other CRM platforms.
+  (Salesforce, Data Entry, Case Logging)
+- Appointment Setting — scheduling and confirming property viewings, service appointments
+  and prospect calls, with records kept up to date in the CRM.
+  (Scheduling, Property Viewings, CRM Updates, Coordination)
+- Documentation & Reports — SOPs, meeting notes, case documentation and basic reports in
+  Microsoft 365. (Word, Excel, SharePoint)
+- Maintenance Dispatch Support — receiving and logging maintenance requests, coordinating
+  with the relevant teams and managing resident expectations.
+  (Work Order Logging, Resident Comms, Dispatch Coordination, Salesforce)
+
+## Tools
+
+- CRM & support: Salesforce (proficient), Genesys Cloud (proficient), property management
+  software (experienced)
+- Productivity: Microsoft 365 (comfortable), automation tools (comfortable)
+- Linux & self-hosting: Linux/Ubuntu and Bash (comfortable), Docker (hands-on),
+  HTTP forwarding (hands-on)
+
+## Experience
+
+- Customer Care Associate — RealPage, Inc., Pasig, Metro Manila (Jan 2026 – Jul 2026).
+  Elevated to a dedicated escalation-handling role; worked directly with corporate
+  management on complex client issues; maintained case records in Salesforce.
+  Skills: Salesforce, escalation handling, case management, client relations.
+- Contact Center Associate I — RealPage, Inc., Pasig, Metro Manila (Sep 2024 – Jul 2026).
+  Inbound maintenance calls and appointment setting for residential leasing prospects across
+  Genesys Cloud, Salesforce and property management CRMs, for multifamily real estate clients.
+- Customer Service Representative — Sutherland, Mandaluyong, NCR (Jul 2024 – Sep 2024).
+  Chat support for a sports streaming startup.
+
+## Certifications
+
+- Lean Six Sigma — White Belt
+- Lean Six Sigma — Yellow Belt
+- Design for Six Sigma — Green Belt
+- CompTIA IT Fundamentals (ITF+)
+
+## Projects
+
+- Self-hosted Ubuntu server: 15+ containerized services managed through Portainer — photo
+  management (Immich), cloud storage (Nextcloud), music streaming (Navidrome), password
+  management (Vaultwarden), DNS-level ad blocking (AdGuard Home) and uptime monitoring.
+  Caddy reverse-proxies every service; Tailscale provides secure remote access.
+  Stack: Docker, Docker Compose, Portainer, Caddy, Tailscale, Linux/Ubuntu, Bash.
+- Matinee (work in progress): a native Letterboxd client for iOS 6.
+  Stack: Objective-C, iOS 6, UIKit. Source: https://github.com/kerthmfy/Matinee-ios6
+
+## Personal site
+
+- https://kerthmfy.github.io/thegoat/ — Kerth's own corner of the internet: the iPhone
+  lineup of iOS 6 screens, the home server and its 15+ containers, the album Trajectories,
+  his GitHub projects, films (Letterboxd), photos (Instagram) and short notes. It is the
+  personal counterpart to this work portfolio.
+
+## Music
+
+- Debut album "Trajectories" — composed, arranged and produced entirely by Kerth Michael
+  Yadao. https://kerth.bandcamp.com/album/trajectories
+- SoundCloud: https://soundcloud.com/kerth-yadao-239260216
+
+## Frequently asked
+
+- Who is Kerth Michael Yadao? An IT specialist and virtual assistant based in Manila,
+  Philippines (UTC+8). He spent two years at RealPage, Inc. handling inbound support,
+  escalated cases, CRM and data management, appointment setting and maintenance dispatch for
+  multifamily real estate clients.
+- What services does he offer? Real estate admin virtual assistance, inbound customer
+  support, CRM and data management, appointment setting, documentation and reports, and
+  maintenance dispatch support.
+- What tools does he work with? Salesforce, Genesys Cloud, property management CRMs,
+  Microsoft 365 and SharePoint, plus Linux (Ubuntu), Bash, Docker, Caddy and Tailscale.
+- Is he available for remote work? Yes — remote roles and freelance projects, flexible hours,
+  overlap with US, AU and EU teams.
+- How can I contact him? yadaokerthmichael@gmail.com, LinkedIn
+  (https://www.linkedin.com/in/kerthfyadao) or OnlineJobs.ph
+  (https://www.onlinejobs.ph/jobseekers/info/4385588).
+
+## Pages
+
+- [Portfolio home](https://kerthmfy.github.io/portfolio_/): about, services, tools,
+  experience, projects, music, FAQ and contact.
+- [Resume](https://kerthmfy.github.io/portfolio_/resume.pdf)
